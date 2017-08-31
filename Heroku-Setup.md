@@ -57,6 +57,8 @@ Everything should be working, test by running `honcho start` locally.
 
 #### Local
 `heroku local:run python manage.py migrate`
+`heroku local:run python manage.py loaddata ideas/fixtures/concepts.json`
 
 #### Heroku
 `heroku run python manage.py migrate`
+`heroku run python manage.py loaddata ideas/fixtures/concepts.json`
